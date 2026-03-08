@@ -1,0 +1,844 @@
+{
+  "users": {
+    "6283132524486@s.whatsapp.net": {
+      "premium": false
+    },
+    "628386868057@s.whatsapp.net": {
+      "premium": false
+    },
+    "6288232994375@s.whatsapp.net": {
+      "premium": false
+    },
+    "6283843620621@s.whatsapp.net": {
+      "premium": false
+    },
+    "6285274198259@s.whatsapp.net": {
+      "premium": false
+    },
+    "6282295391403@s.whatsapp.net": {
+      "premium": false
+    },
+    "6285833264600@s.whatsapp.net": {
+      "premium": false
+    },
+    "120363284474186038@newsletter": {
+      "premium": false
+    },
+    "120363160757210405@newsletter": {
+      "premium": false
+    },
+    "30975992061967@lid": {
+      "premium": false
+    },
+    "120363311609903865@newsletter": {
+      "premium": false
+    },
+    "1327782486129@lid": {
+      "premium": false
+    },
+    "120363402019414675@newsletter": {
+      "premium": false
+    },
+    "73260012183662@lid": {
+      "premium": false
+    },
+    "219846725902525@lid": {
+      "premium": false
+    },
+    "120363404446053939@newsletter": {
+      "premium": false
+    },
+    "120363421351741485@newsletter": {
+      "premium": false
+    },
+    "120363419967954188@newsletter": {
+      "premium": false
+    },
+    "6283866621434@s.whatsapp.net": {
+      "premium": false
+    },
+    "6283164465401@s.whatsapp.net": {
+      "premium": false
+    },
+    "6282234563336@s.whatsapp.net": {
+      "premium": false
+    },
+    "232469836087361@lid": {
+      "premium": false
+    },
+    "220263656472711@lid": {
+      "premium": false
+    },
+    "120363403502978738@newsletter": {
+      "premium": false
+    },
+    "120363423292825072@newsletter": {
+      "premium": false
+    },
+    "120363305826981567@newsletter": {
+      "premium": false
+    },
+    "120363419584291791@newsletter": {
+      "premium": false
+    },
+    "120363400363337568@newsletter": {
+      "premium": false
+    },
+    "120363397080669554@newsletter": {
+      "premium": false
+    },
+    "120363421366320253@newsletter": {
+      "premium": false
+    },
+    "115878720966785@lid": {
+      "premium": false
+    },
+    "120363400297473298@newsletter": {
+      "premium": false
+    },
+    "120363426611097080@newsletter": {
+      "premium": false
+    },
+    "250555591045184@lid": {
+      "premium": false
+    },
+    "120363403661681272@newsletter": {
+      "premium": false
+    },
+    "48911691583739@lid": {
+      "premium": false
+    },
+    "74664298684597@lid": {
+      "premium": false,
+      "antidelete": true
+    },
+    "71559138005197@lid": {
+      "premium": false
+    },
+    "6283853142299@lid": {
+      "premium": false,
+      "judiStats": {
+        "totalGambles": 3,
+        "totalWins": 2,
+        "totalSpent": 180,
+        "totalEarned": 210,
+        "biggestWin": 150,
+        "biggestLoss": 100,
+        "jackpotHits": 1,
+        "currentStreak": 2,
+        "bestStreak": 2
+      },
+      "judiWinrate": 100,
+      "coin": 150,
+      "exp": 80,
+      "gameStats": {
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "6283191452244@lid": {
+      "premium": false
+    },
+    "6285191222582@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "48340075044865@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "120363425809110720@newsletter": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "179272387936276@lid": {
+      "premium": false
+    },
+    "228853087744021@lid": {
+      "premium": false
+    },
+    "17536894334@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 80,
+      "gameStats": {
+        "wins": 1,
+        "losses": 0
+      },
+      "judiStats": {
+        "totalGambles": 1,
+        "totalWins": 0,
+        "totalSpent": 120,
+        "totalEarned": 0,
+        "biggestWin": 0,
+        "biggestLoss": 120,
+        "jackpotHits": 0,
+        "currentStreak": 0,
+        "bestStreak": 0
+      },
+      "judiWinrate": 30
+    },
+    "30829996699743@lid": {
+      "premium": false
+    },
+    "26435607630061@lid": {
+      "premium": false
+    },
+    "120363421160571057@newsletter": {
+      "premium": false
+    },
+    "120363408261992472@newsletter": {
+      "premium": false
+    },
+    "6283853142299@s.whatsapp.net": {
+      "coin": 120,
+      "exp": 80,
+      "gameStats": {
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "6285806360312@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6281632133381@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6287754407675@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "628886254942@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285693463964@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "628139354321@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285275242905@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6281220213469@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283141882126@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6282338702226@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285810287828@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283857397797@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "628136153010@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283134595320@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "92393940467758@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285720964463@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283829426936@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283836530522@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285246646669@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283182850342@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "120363423858419130@g.us": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6283184330923@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6281264871174@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285136899527@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285122576015@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285117351310@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "120363418003716250@newsletter": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "120363425755626871@g.us": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6288296805170@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285752038389@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6282194737560@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "628991977555@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "628999889149@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "224747266801835@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "6285173302559@lid": {
+      "premium": false,
+      "coin": 0,
+      "exp": 0,
+      "gameStats": {
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "groups": {
+    "120363423363418172@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": false
+    },
+    "120363419672679140@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": false
+    },
+    "120363423858419130@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": true,
+      "muted": {
+        "6285191222582@s.whatsapp.net": true
+      },
+      "warns": {
+        "6285191222582@s.whatsapp.net": 0,
+        "6285191222582": 4
+      },
+      "stats": {
+        "74664298684597": {
+          "count": 59,
+          "name": "dyy̧͈͇̘͎̫͙̰̗̩silencȩ̣̰͓̻͎͡—ん"
+        },
+        "6283853142299": {
+          "count": 654,
+          "name": "dyy̧͈͇̘͎̫͙̰̗̩silencȩ̣̰͓̻͎͡—ん"
+        },
+        "6285191222582": {
+          "count": 44,
+          "name": "i am b0t"
+        },
+        "71559138005197": {
+          "count": 1,
+          "name": "i am b0t"
+        },
+        "17536894334": {
+          "count": 31,
+          "name": "b0t for you"
+        },
+        "120363423858419130": {
+          "count": 1,
+          "name": ""
+        }
+      },
+      "schedule": {
+        "autoClose": "15:13"
+      },
+      "reminders": [
+        {
+          "id": "QXCVU",
+          "time": 1772667648516,
+          "message": "MEMEK BAU",
+          "by": "6283853142299@lid"
+        }
+      ],
+      "autoreact": false,
+      "welcomeText": "> 🎰 *SLOT MACHINE*\n\n> 💰 Koin kamu: 0\n> 🎯 Winrate: 30%\n\n> 📝 *COMMANDS:*\n> .judi <bet> - Spin 1x\n> .judi <bet> 3 - Spin 3x\n> .judi <bet> 5 - Spin 5x\n> .judi <bet> 10 - Spin 10x\n> .judi stats - Statistik\n\n> 💎 *MULTIPLIER:*\n> 2 sama = 1.5x | 3 sama = 2x\n> 🎰 Jackpot = 10x | 💎 = 5x | 7️⃣ = 4x | ⭐ = 3x",
+      "antidelete": true,
+      "antiforward": true,
+      "antimedia": {
+        "imageMessage": true,
+        "image": true,
+        "video": false,
+        "audio": false,
+        "document": false,
+        "sticker": false
+      },
+      "hourlyStats": {
+        "0": 18,
+        "1": 1,
+        "8": 6,
+        "9": 4,
+        "10": 6,
+        "11": 13,
+        "12": 13,
+        "13": 19,
+        "14": 36,
+        "15": 6,
+        "16": 12,
+        "18": 9,
+        "19": 35,
+        "21": 50,
+        "22": 53,
+        "23": 53
+      },
+      "statsSince": 1772735335070,
+      "banchat": false,
+      "antitagsw": false,
+      "warnsAntitagsw": {
+        "6285191222582": 1
+      },
+      "leave": true,
+      "memberNames": {},
+      "autoRespon": {}
+    },
+    "120363145666688244@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": false,
+      "stats": {
+        "6285806360312": {
+          "count": 7,
+          "name": "Nino. sr"
+        },
+        "6281632133381": {
+          "count": 14,
+          "name": "•さくら🦇"
+        },
+        "628886254942": {
+          "count": 5,
+          "name": "TuanMuda"
+        },
+        "6285693463964": {
+          "count": 9,
+          "name": "Chil"
+        },
+        "628139354321": {
+          "count": 2,
+          "name": "Naufalrizkulloh"
+        },
+        "6285275242905": {
+          "count": 9,
+          "name": "⍟I'≋M  ≋F≋O≋R  ≋Y≋O≋U≋⍟"
+        },
+        "6281220213469": {
+          "count": 23,
+          "name": "my name is maulidina 😌😌"
+        },
+        "6283141882126": {
+          "count": 11,
+          "name": "๑⁠♡cil♡⁠๑"
+        },
+        "6283853142299": {
+          "count": 3,
+          "name": "dyy̧͈͇̘͎̫͙̰̗̩silencȩ̣̰͓̻͎͡—ん"
+        }
+      },
+      "hourlyStats": {
+        "17": 8,
+        "18": 75
+      },
+      "statsSince": 1772819953781
+    },
+    "120363424000170113@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": false,
+      "stats": {
+        "6287754407675": {
+          "count": 26,
+          "name": "Yusuf"
+        },
+        "6282338702226": {
+          "count": 10,
+          "name": "Pelooww"
+        },
+        "6283857397797": {
+          "count": 17,
+          "name": "i'am ryan and not femboy"
+        },
+        "628136153010": {
+          "count": 4,
+          "name": "Yass"
+        },
+        "6283134595320": {
+          "count": 2,
+          "name": "—pa|nn"
+        },
+        "6285720964463": {
+          "count": 6,
+          "name": "𝗸𝗶𝘁𝘀𝘂𝗺é.."
+        },
+        "6283829426936": {
+          "count": 6,
+          "name": "kyfck"
+        },
+        "6285246646669": {
+          "count": 3,
+          "name": "爱|•SʜɪSHUI"
+        },
+        "6283853142299": {
+          "count": 5,
+          "name": "dyy̧͈͇̘͎̫͙̰̗̩silencȩ̣̰͓̻͎͡—ん"
+        }
+      },
+      "hourlyStats": {
+        "17": 2,
+        "18": 77
+      },
+      "statsSince": 1772819953921
+    },
+    "120363425755626871@g.us": {
+      "antilink": false,
+      "antilink2": false,
+      "autopromosi": false,
+      "welcome": false,
+      "stats": {
+        "6283853142299": {
+          "count": 56,
+          "name": "dyy̧͈͇̘͎̫͙̰̗̩silencȩ̣̰͓̻͎͡—ん"
+        },
+        "6285810287828": {
+          "count": 16,
+          "name": "ディカ"
+        },
+        "6283836530522": {
+          "count": 3,
+          "name": "Ryy?, Yes Mom?"
+        },
+        "6283182850342": {
+          "count": 2,
+          "name": "Muklas Biology"
+        },
+        "6283184330923": {
+          "count": 1,
+          "name": "undefined"
+        },
+        "6281264871174": {
+          "count": 18,
+          "name": "Jamilaah"
+        },
+        "6285136899527": {
+          "count": 11,
+          "name": "الأَرْض`"
+        },
+        "6285122576015": {
+          "count": 7,
+          "name": "ＧｅｎＺ𓆌"
+        },
+        "6285117351310": {
+          "count": 1,
+          "name": "See You Kyou4nn"
+        },
+        "120363425755626871": {
+          "count": 2,
+          "name": ""
+        },
+        "6288296805170": {
+          "count": 33,
+          "name": "waki waki"
+        },
+        "6285752038389": {
+          "count": 3,
+          "name": "Ikyy"
+        },
+        "6282194737560": {
+          "count": 18,
+          "name": "gé"
+        },
+        "628991977555": {
+          "count": 10,
+          "name": "é"
+        },
+        "628999889149": {
+          "count": 1,
+          "name": "Alputraa"
+        },
+        "6285173302559": {
+          "count": 3,
+          "name": "irfan nofiyanto"
+        }
+      },
+      "hourlyStats": {
+        "17": 1,
+        "18": 41,
+        "19": 23,
+        "20": 20,
+        "21": 66,
+        "22": 24,
+        "23": 10
+      },
+      "statsSince": 1772819961185,
+      "memberNames": {}
+    }
+  },
+  "settings": {
+    "owner": [],
+    "list": {},
+    "bljpm": [
+      "120363419672679140@g.us"
+    ],
+    "mode": "public",
+    "hits": 827,
+    "resellerGroups": [
+      "120363423858419130@g.us"
+    ],
+    "ptlServers": {
+      "3": {
+        "userId": 2,
+        "username": "tes",
+        "createdAt": 1772816170156,
+        "expiry": 1775408170156
+      }
+    },
+    "channels": [
+      {
+        "name": "ch1",
+        "jid": "120363425809110720@newsletter",
+        "addedAt": 1772835781321,
+        "addedBy": "6283853142299@lid"
+      }
+    ]
+  }
+}
